@@ -3,4 +3,5 @@
 	(lib (name "MAX30101EFD+T") (type "KiCad") (uri "${KIPRJMOD}/ul_MAX30101EFD-T") (options "") (descr ""))
 	(lib (name "CP2102N-A02-GQFN28") (type "KiCad") (uri "C:/Users/FikayoOguntunde/Downloads/CP2102N_A02_GQFN28/KiCADv6/2026-10-10_01-13-38.kicad_sym") (options "") (descr ""))
 	(lib (name "BMA400") (type "KiCad") (uri "C:/Users/FikayoOguntunde/Downloads/BMA400/KiCADv6") (options "") (descr ""))
+	(lib (name "LC76GABMD") (type "KiCad") (uri "C:/Users/FikayoOguntunde/Downloads/ul_LC76GABMD/KiCADv6") (options "") (descr ""))
 )
