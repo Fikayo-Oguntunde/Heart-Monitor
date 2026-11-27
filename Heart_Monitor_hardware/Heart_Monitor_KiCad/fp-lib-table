@@ -3,6 +3,6 @@
 	(lib (name "LC76GABMD") (type "KiCad") (uri "C:/Users/FikayoOguntunde/Downloads/ul_LC76GABMD/KiCADv6/footprints.pretty") (options "") (descr ""))
 	(lib (name "PPX-C025GL1W") (type "KiCad") (uri "${KIPRJMOD}/PPX-C025GL1W.pretty") (options "") (descr ""))
 	(lib (name "Library") (type "KiCad") (uri "${KIPRJMOD}/PPX-C025GL1W.pretty/Library.pretty") (options "") (descr ""))
-	(lib (name "Library") (type "KiCad") (uri "${KIPRJMOD}/PPX-C025GL1W.pretty/Library.pretty/Library.pretty") (options "") (descr ""))
+	(lib (name "Library2") (type "KiCad") (uri "${KIPRJMOD}/PPX-C025GL1W.pretty/Library.pretty/Library.pretty") (options "") (descr ""))
 	(lib (name "GNSS_antenna") (type "KiCad") (uri "C:/Users/FikayoOguntunde/Documents/GNSS_antenna.pretty") (options "") (descr ""))
 )
