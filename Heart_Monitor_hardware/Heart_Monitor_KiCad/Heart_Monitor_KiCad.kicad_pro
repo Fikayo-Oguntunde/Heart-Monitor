@@ -76,7 +76,16 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "annular_width|173070000|102710000|9e48480f-78c5-4b0e-b33d-50152590879e|00000000-0000-0000-0000-000000000000",
+          "This is how the footrpint is supposed to be"
+        ],
+        [
+          "annular_width|173070000|110710000|f098f58b-544a-437c-a755-fc6e861775c1|00000000-0000-0000-0000-000000000000",
+          "This is how the footrpint is supposed to be"
+        ]
+      ],
       "meta": {
         "version": 2
       },
