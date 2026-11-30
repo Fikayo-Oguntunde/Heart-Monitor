@@ -5,4 +5,5 @@
 	(lib (name "Library") (type "KiCad") (uri "${KIPRJMOD}/PPX-C025GL1W.pretty/Library.pretty") (options "") (descr ""))
 	(lib (name "Library2") (type "KiCad") (uri "${KIPRJMOD}/PPX-C025GL1W.pretty/Library.pretty/Library.pretty") (options "") (descr ""))
 	(lib (name "GNSS_antenna") (type "KiCad") (uri "C:/Users/FikayoOguntunde/Documents/GNSS_antenna.pretty") (options "") (descr ""))
+	(lib (name "Tactile Button") (type "KiCad") (uri "${KIPRJMOD}/Heart_Monitor_lib.pretty") (options "") (descr ""))
 )

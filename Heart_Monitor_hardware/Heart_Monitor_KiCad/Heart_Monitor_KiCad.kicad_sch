@@ -2262,184 +2262,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:L"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "L"
-				(at -1.27 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "L"
-				(at 1.905 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Inductor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "inductor choke coil reactor magnetic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "L_0_1"
-				(arc
-					(start 0 2.54)
-					(mid 0.6323 1.905)
-					(end 0 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 1.27)
-					(mid 0.6323 0.635)
-					(end 0 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 0.6323 -0.635)
-					(end 0 -1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -1.27)
-					(mid 0.6323 -1.905)
-					(end 0 -2.54)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "L_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -6985,42 +6807,34 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_Push"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
+		(symbol "Tactile Button:FTC252012S3R3MBCA"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 1.27 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "SW_Push"
-				(at 0 -1.524 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
+			(property "Reference" "U"
 				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "FTC252012S3R3MBCA"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Heart_Monitor_lib:IND-SMD_L2.5-W2.0"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -7030,8 +6844,8 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
-				(at 0 5.08 0)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C5832373.pdf"
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -7041,7 +6855,7 @@
 					)
 				)
 			)
-			(property "Description" "Push button switch, generic, two pins"
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7052,7 +6866,40 @@
 					)
 				)
 			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(property "Manufacturer" "cjiang(长江微电)"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "FTC252012S3R3MBCA"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C5832373"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Power Inductors"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7063,10 +6910,11 @@
 					)
 				)
 			)
-			(symbol "SW_Push_0_1"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
+			(symbol "FTC252012S3R3MBCA_0_1"
+				(arc
+					(start -4.06 0.01)
+					(mid -3.035 1.0102)
+					(end -2.03 -0.01)
 					(stroke
 						(width 0)
 						(type default)
@@ -7075,10 +6923,10 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.048)
-					)
+				(arc
+					(start -2.03 0.01)
+					(mid -1.005 1.0102)
+					(end 0 -0.01)
 					(stroke
 						(width 0)
 						(type default)
@@ -7087,9 +6935,10 @@
 						(type none)
 					)
 				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
+				(arc
+					(start 0 0.01)
+					(mid 1.0249 1.0101)
+					(end 2.03 -0.01)
 					(stroke
 						(width 0)
 						(type default)
@@ -7098,10 +6947,10 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy -2.54 1.27)
-					)
+				(arc
+					(start 2.03 0.01)
+					(mid 3.0549 1.0101)
+					(end 4.06 -0.01)
 					(stroke
 						(width 0)
 						(type default)
@@ -7110,8 +6959,245 @@
 						(type none)
 					)
 				)
-				(pin passive line
+				(pin unspecified line
 					(at -5.08 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Tactile Button:SKQGABE010"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "KEY"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SKQGABE010"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Heart_Monitor_lib:KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_ALPS_SKQGABE010_5-2-5-2-1-5-1-57N_C115351.html"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "ALPSALPINE(阿尔卑斯阿尔派)"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "SKQGABE010"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C115351"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Tactile Switches"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SKQGABE010_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -3.81) (xy 2.54 -3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -0.25) (xy -0.25 -2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 0.25)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.25) (xy 0 -0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -0.51)
+					(radius 0.25)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.03)
+					(radius 0.25)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 0 -2.03)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 1.27 0)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -7128,8 +7214,8 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 5.08 0 180)
+				(pin unspecified line
+					(at 5.08 1.27 180)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -7139,6 +7225,42 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 -3.81 0)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 5.08 -3.81 180)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9607,12 +9729,6 @@
 		(uuid "0632a897-41da-4f55-bd6c-8f0cd7470b3e")
 	)
 	(junction
-		(at 53.34 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "096f0d99-41e6-4634-a80d-9643b2cf0ace")
-	)
-	(junction
 		(at 53.34 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9655,7 +9771,7 @@
 		(uuid "43415d99-bd46-4399-b71f-810476217c72")
 	)
 	(junction
-		(at 72.39 137.16)
+		(at 67.31 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "44572e5a-a9a6-4d86-a3ca-4aa82e40bafb")
@@ -9685,7 +9801,7 @@
 		(uuid "5a5b730b-ecbc-4fb1-bc07-84e28be51f93")
 	)
 	(junction
-		(at 22.86 143.51)
+		(at 22.86 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ee3973d-8cee-464c-b089-8a503bbb051a")
@@ -9755,6 +9871,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b16d1d31-5fac-4ada-9ec2-d92abdb64f97")
+	)
+	(junction
+		(at 50.8 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b8d7fea5-6cbf-44ee-84f0-13404505dd4a")
 	)
 	(junction
 		(at 24.13 68.58)
@@ -9845,6 +9967,10 @@
 		(uuid "55c5976c-54c1-4641-b248-69ba12d5e23c")
 	)
 	(no_connect
+		(at 259.08 80.01)
+		(uuid "6c269e86-01f2-42c3-9894-f214e950f21d")
+	)
+	(no_connect
 		(at 307.34 160.02)
 		(uuid "6f46eb8f-de0d-4c8b-b7ee-c733a4c4d6fe")
 	)
@@ -9877,8 +10003,16 @@
 		(uuid "8e1a116e-aa1f-4bb9-938c-b33ad5646e8d")
 	)
 	(no_connect
+		(at 237.49 71.12)
+		(uuid "9611ae59-7baf-48a5-bfdb-b36ac2cad3aa")
+	)
+	(no_connect
 		(at 307.34 185.42)
 		(uuid "9dd9fd71-f19e-4f48-923a-7dfd23cb88f3")
+	)
+	(no_connect
+		(at 269.24 74.93)
+		(uuid "9efc69d4-cb0d-4cb7-b0bf-262497089c15")
 	)
 	(no_connect
 		(at 222.25 222.25)
@@ -9911,6 +10045,10 @@
 	(no_connect
 		(at 368.3 170.18)
 		(uuid "e5706fa0-eaa7-4181-aa03-8ddc2c45985a")
+	)
+	(no_connect
+		(at 227.33 76.2)
+		(uuid "f5d93237-6f4e-42d5-8485-e0274f42fc6f")
 	)
 	(no_connect
 		(at 203.2 138.43)
@@ -9968,17 +10106,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 143.51) (xy 22.86 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "037d8869-ced7-4d4d-927e-46162df3535f")
-	)
-	(wire
-		(pts
-			(xy 237.49 72.39) (xy 237.49 77.47)
+			(xy 240.03 71.12) (xy 240.03 76.2)
 		)
 		(stroke
 			(width 0)
@@ -10025,16 +10153,6 @@
 			(type default)
 		)
 		(uuid "07391f62-c33b-4e0e-89bf-cd2f1fbbc86e")
-	)
-	(wire
-		(pts
-			(xy 22.86 152.4) (xy 22.86 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "074afab5-fef1-4c7f-a2e4-a2dd16e7759e")
 	)
 	(wire
 		(pts
@@ -10288,7 +10406,7 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 143.51) (xy 22.86 143.51)
+			(xy 20.32 146.05) (xy 22.86 146.05)
 		)
 		(stroke
 			(width 0)
@@ -10438,7 +10556,7 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 62.23) (xy 237.49 64.77)
+			(xy 240.03 60.96) (xy 240.03 63.5)
 		)
 		(stroke
 			(width 0)
@@ -10458,7 +10576,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 76.2) (xy 256.54 77.47)
+			(xy 256.54 74.93) (xy 256.54 76.2)
 		)
 		(stroke
 			(width 0)
@@ -10538,16 +10656,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 137.16) (xy 72.39 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32d6cdfa-7cba-46da-9160-b5545122446e")
-	)
-	(wire
-		(pts
 			(xy 303.53 238.76) (xy 303.53 241.3)
 		)
 		(stroke
@@ -10595,6 +10703,16 @@
 			(type default)
 		)
 		(uuid "34db23c5-fb03-4155-8149-88b822dcde48")
+	)
+	(wire
+		(pts
+			(xy 50.8 139.7) (xy 50.8 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "353130fe-29a5-4f6c-8b44-063d14915a05")
 	)
 	(wire
 		(pts
@@ -10718,6 +10836,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 69.85) (xy 223.52 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fd49400-c5b8-4e29-a948-21bf16713f8c")
+	)
+	(wire
+		(pts
 			(xy 238.76 171.45) (xy 238.76 177.8)
 		)
 		(stroke
@@ -10765,6 +10893,16 @@
 			(type default)
 		)
 		(uuid "43660a00-55c1-456a-a78d-f693efb4a9c2")
+	)
+	(wire
+		(pts
+			(xy 22.86 153.67) (xy 22.86 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "439c4688-158f-4552-8847-3f56061b31bf")
 	)
 	(wire
 		(pts
@@ -10978,16 +11116,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 137.16) (xy 53.34 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56ba4dbc-9118-48a5-80c1-7c2a6b0a9106")
-	)
-	(wire
-		(pts
 			(xy 171.45 30.48) (xy 175.26 30.48)
 		)
 		(stroke
@@ -11118,16 +11246,6 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 77.47) (xy 223.52 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "611b983c-72ae-485d-913d-0d26f7651d11")
-	)
-	(wire
-		(pts
 			(xy 203.2 115.57) (xy 213.36 115.57)
 		)
 		(stroke
@@ -11228,13 +11346,23 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 77.47) (xy 237.49 77.47)
+			(xy 237.49 76.2) (xy 240.03 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6b66c201-632f-4cf8-a4a3-fa107356f700")
+	)
+	(wire
+		(pts
+			(xy 223.52 71.12) (xy 227.33 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cc73b3e-b607-4da0-8a84-4d601e6fab10")
 	)
 	(wire
 		(pts
@@ -11368,7 +11496,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 76.2) (xy 256.54 76.2)
+			(xy 259.08 74.93) (xy 256.54 74.93)
 		)
 		(stroke
 			(width 0)
@@ -11465,6 +11593,16 @@
 			(type default)
 		)
 		(uuid "8d205a7a-bdcc-43ba-a6d6-aab2721c7f7c")
+	)
+	(wire
+		(pts
+			(xy 53.34 139.7) (xy 53.34 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d6f19bb-5be3-483f-a751-0cd10b07968b")
 	)
 	(wire
 		(pts
@@ -11605,16 +11743,6 @@
 			(type default)
 		)
 		(uuid "983b486b-0eb5-42df-bf46-164b79ee501f")
-	)
-	(wire
-		(pts
-			(xy 223.52 77.47) (xy 224.79 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98781582-ce84-402a-9e2d-4eba8f89e576")
 	)
 	(wire
 		(pts
@@ -11848,26 +11976,6 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 130.81) (xy 22.86 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae468a5e-8b06-439c-8630-5bee652690a6")
-	)
-	(wire
-		(pts
-			(xy 72.39 137.16) (xy 78.74 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1b6ee6a-59f5-47a2-81b7-f93ed3e1ebf1")
-	)
-	(wire
-		(pts
 			(xy 147.32 125.73) (xy 149.86 125.73)
 		)
 		(stroke
@@ -12068,16 +12176,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 137.16) (xy 55.88 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5daa32a-0aaf-40a6-9c8e-eb4f75b4b410")
-	)
-	(wire
-		(pts
 			(xy 295.91 62.23) (xy 295.91 67.31)
 		)
 		(stroke
@@ -12155,16 +12253,6 @@
 			(type default)
 		)
 		(uuid "cfacc995-2587-49c8-a760-f07234ed3bd7")
-	)
-	(wire
-		(pts
-			(xy 53.34 139.7) (xy 53.34 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfe183c3-2902-481f-8905-78360b47fa23")
 	)
 	(wire
 		(pts
@@ -12248,7 +12336,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 137.16) (xy 69.85 137.16)
+			(xy 64.77 137.16) (xy 78.74 137.16)
 		)
 		(stroke
 			(width 0)
@@ -12338,16 +12426,6 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 144.78) (xy 22.86 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3b094d8-9006-4128-8bef-04aed9697453")
-	)
-	(wire
-		(pts
 			(xy 138.43 190.5) (xy 143.51 190.5)
 		)
 		(stroke
@@ -12378,7 +12456,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 76.2) (xy 273.05 76.2)
+			(xy 269.24 80.01) (xy 273.05 80.01)
 		)
 		(stroke
 			(width 0)
@@ -12827,7 +12905,7 @@
 		(uuid "36f73e15-26e0-4992-b4d7-2313cd970968")
 	)
 	(label "CHIP_PU"
-		(at 273.05 76.2 0)
+		(at 273.05 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12957,7 +13035,7 @@
 		(uuid "4f3c308d-ab37-49c5-a889-4066219f8644")
 	)
 	(label "GPIO_0"
-		(at 237.49 77.47 0)
+		(at 240.03 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13087,7 +13165,7 @@
 		(uuid "680bfac4-c8f4-46dc-a512-10dc1e5b87fb")
 	)
 	(label "VFB"
-		(at 20.32 143.51 90)
+		(at 20.32 146.05 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13727,7 +13805,7 @@
 		(uuid "fcee69e5-cf3d-433c-a499-2fc36e3db722")
 	)
 	(label "SW"
-		(at 52.07 137.16 180)
+		(at 50.8 135.89 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13896,7 +13974,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C368809"
+		(property "LCSC" "C23733"
 			(at 186.69 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -14068,7 +14146,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C105871"
+		(property "LCSC" "C25900"
 			(at 53.34 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -14104,7 +14182,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0d5a38f7-e57d-4809-98e7-ea6dbabe9bfc")
 		(property "Reference" "#PWR02"
 			(at 22.86 134.62 0)
@@ -14118,7 +14195,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 22.86 125.73 0)
+			(at 26.416 128.524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14440,7 +14517,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 22.86 135.89 180)
+		(at 22.86 134.62 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14450,7 +14527,7 @@
 		(dnp no)
 		(uuid "126cb9df-c772-484e-a6d1-cf21192cfb3c")
 		(property "Reference" "R1"
-			(at 28.194 137.668 0)
+			(at 28.194 136.398 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14459,8 +14536,8 @@
 				)
 			)
 		)
-		(property "Value" "33.2K"
-			(at 28.194 135.128 0)
+		(property "Value" "33k"
+			(at 28.194 133.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14469,8 +14546,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 24.638 135.89 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 24.638 134.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14481,7 +14558,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 22.86 135.89 0)
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14492,7 +14569,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 22.86 135.89 0)
+			(at 22.86 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C4216"
+			(at 22.86 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14847,7 +14935,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 22.86 148.59 0)
+		(at 22.86 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14858,7 +14946,7 @@
 		(fields_autoplaced yes)
 		(uuid "18c426c5-b46b-4230-b61d-b3602a006a16")
 		(property "Reference" "R2"
-			(at 26.67 147.3199 0)
+			(at 26.67 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14869,7 +14957,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 26.67 149.8599 0)
+			(at 26.67 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14880,7 +14968,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 21.082 148.59 90)
+			(at 21.082 149.86 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14891,7 +14979,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 22.86 148.59 0)
+			(at 22.86 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14902,7 +14990,18 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 22.86 148.59 0)
+			(at 22.86 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 22.86 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15196,7 +15295,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "1c33a1e2-9102-4f6b-a02f-ea966ce824d0")
 		(property "Reference" "U10"
@@ -15557,6 +15656,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15525"
+			(at 27.94 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f5dfb7c0-eb1f-463a-9b4b-0a376903db02")
 		)
@@ -15574,7 +15684,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 187.96 149.86 270)
+		(at 187.96 149.86 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15582,10 +15692,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1d964fdf-5105-4387-9d31-74e4d5ec15fa")
-		(property "Reference" "#FLG01"
-			(at 189.865 149.86 0)
+		(property "Reference" "#FLG02"
+			(at 187.96 151.765 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15596,14 +15705,13 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 191.77 149.8599 90)
+			(at 194.056 150.114 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -15645,7 +15753,7 @@
 		(instances
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "#FLG01")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -15823,88 +15931,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L")
-		(at 59.69 137.16 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "22c124d5-c8ed-4c4f-b716-fc46848cbd7e")
-		(property "Reference" "L1"
-			(at 59.69 132.08 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "3.3uH"
-			(at 59.69 134.62 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_1008_2520Metric"
-			(at 59.69 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Inductor"
-			(at 59.69 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "16ab5f79-1642-455e-af02-10ba44bae212")
-		)
-		(pin "1"
-			(uuid "68e07a6d-f59f-4b3f-90b6-5919774c0f07")
-		)
-		(instances
-			(project "Heart_Monitor_KiCad"
-				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "L1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
-		(at 237.49 62.23 0)
+		(at 240.03 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15914,8 +15942,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "23151ad7-b5cf-466c-b194-9cccb80ad438")
-		(property "Reference" "#PWR047"
-			(at 237.49 66.04 0)
+		(property "Reference" "#PWR049"
+			(at 240.03 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15926,7 +15954,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 237.49 57.15 0)
+			(at 240.03 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15936,7 +15964,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 237.49 62.23 0)
+			(at 240.03 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15947,7 +15975,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 62.23 0)
+			(at 240.03 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15958,7 +15986,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 237.49 62.23 0)
+			(at 240.03 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15974,7 +16002,7 @@
 		(instances
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "#PWR047")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -16216,7 +16244,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C105871"
+		(property "LCSC" "C25900"
 			(at 74.93 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -16471,97 +16499,6 @@
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
 					(reference "#PWR023")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 264.16 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2faabc50-50a2-4ffa-afe6-ef5a405aa1bc")
-		(property "Reference" "RESET1"
-			(at 264.16 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 264.16 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP0"
-			(at 264.16 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 264.16 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C115351"
-			(at 264.16 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "011901a8-f8d7-481d-8c37-a855103e5297")
-		)
-		(pin "1"
-			(uuid "684a1fe2-c07e-4e3a-bc44-0d82fa1c474c")
-		)
-		(instances
-			(project "Heart_Monitor_KiCad"
-				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "RESET1")
 					(unit 1)
 				)
 			)
@@ -17268,7 +17205,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C368809"
+		(property "LCSC" "C23733"
 			(at 198.12 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -17384,7 +17321,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d76fbda-8c35-498a-958d-9a089a5a42e3")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG03"
 			(at 208.28 106.045 0)
 			(hide yes)
 			(show_name no)
@@ -17444,7 +17381,7 @@
 		(instances
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "#FLG02")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -17506,6 +17443,17 @@
 			)
 		)
 		(property "Description" "2A Synchronous Step-Down Voltage Regulator, Adjustable Output Voltage, 4.5-17V Input Voltage, SOT-23-6"
+			(at 64.77 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C90061"
 			(at 64.77 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -17598,6 +17546,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 38.1 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15525"
+			(at 38.1 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17969,7 +17928,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 22.86 153.67 0)
+		(at 22.86 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17977,10 +17936,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "48dee4c4-46bc-4c26-808d-589d1539c832")
 		(property "Reference" "#PWR03"
-			(at 22.86 160.02 0)
+			(at 22.86 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17991,7 +17949,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 22.86 158.75 0)
+			(at 26.162 156.972 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18001,7 +17959,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 22.86 153.67 0)
+			(at 22.86 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18012,7 +17970,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 22.86 153.67 0)
+			(at 22.86 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18023,7 +17981,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 22.86 153.67 0)
+			(at 22.86 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18282,84 +18240,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 223.52 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "50037611-acf8-47d6-9bd0-b710961b923b")
-		(property "Reference" "#PWR043"
-			(at 223.52 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 223.52 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 223.52 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 223.52 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 223.52 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3f6511c6-8e0c-4806-a6a4-0fe2c15f3198")
-		)
-		(instances
-			(project "Heart_Monitor_KiCad"
-				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "#PWR043")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 351.79 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -18593,6 +18473,136 @@
 		)
 	)
 	(symbol
+		(lib_id "Tactile Button:SKQGABE010")
+		(at 232.41 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "56d512bf-7bce-47fd-88a6-f6fdac9b1174")
+		(property "Reference" "BOOT1"
+			(at 232.41 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SKQGABE010"
+			(at 232.41 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Tactile Button:KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4"
+			(at 232.41 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_ALPS_SKQGABE010_5-2-5-2-1-5-1-57N_C115351.html"
+			(at 232.41 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ALPSALPINE(阿尔卑斯阿尔派)"
+			(at 232.41 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SKQGABE010"
+			(at 232.41 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C115351"
+			(at 232.41 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C115351 "
+			(at 232.41 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b96b4d8-1b91-4247-86f7-2b5d499ddd97")
+		)
+		(pin "2"
+			(uuid "fd4bc929-1625-4614-a49c-a9f3ec87a768")
+		)
+		(pin "3"
+			(uuid "6a4006cf-6783-4548-89d8-4514ffa196f7")
+		)
+		(pin "4"
+			(uuid "d1237533-266f-4430-ade0-c27e65647c00")
+		)
+		(instances
+			(project "Heart_Monitor_KiCad"
+				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
+					(reference "BOOT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 78.74 137.16 0)
 		(unit 1)
@@ -18604,7 +18614,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "571ce09c-8d5e-4197-9589-8732232a1f66")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR017"
 			(at 78.74 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -18664,7 +18674,7 @@
 		(instances
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "#PWR016")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -18825,6 +18835,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 45.72 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "086ef2c2-66e5-41ea-a865-bd33cb3be8ad")
 		)
@@ -18835,6 +18856,96 @@
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 22.86 142.24 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a8cfae3-0a9f-4d4a-ba6b-1da9914ffeac")
+		(property "Reference" "R17"
+			(at 28.194 144.018 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200"
+			(at 28.194 141.478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 24.638 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 22.86 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 22.86 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3542cc2-5adf-4431-911b-1d8a9d5133d7")
+		)
+		(pin "2"
+			(uuid "a435fd2b-da36-443c-a622-9508b5a541f1")
+		)
+		(instances
+			(project "Heart_Monitor_KiCad"
+				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -19186,97 +19297,6 @@
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
 					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 229.87 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5ec181f3-070b-4ffa-a4d7-021b96a6151a")
-		(property "Reference" "BOOT1"
-			(at 229.87 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 229.87 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP0"
-			(at 229.87 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 229.87 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 229.87 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C115351"
-			(at 229.87 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e63dca8c-67d0-47be-a679-d7dd9d43d8c0")
-		)
-		(pin "1"
-			(uuid "19f15952-1e10-487c-804e-be16c9b256aa")
-		)
-		(instances
-			(project "Heart_Monitor_KiCad"
-				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "BOOT1")
 					(unit 1)
 				)
 			)
@@ -22334,7 +22354,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C368809"
+		(property "LCSC" "C23733"
 			(at 55.88 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -22587,7 +22607,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C105875"
+		(property "LCSC" "C25104"
 			(at 351.79 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -22796,7 +22816,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6ddb74f-dfed-4bc0-9c65-b985942b5561")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG04"
 			(at 255.27 106.045 0)
 			(hide yes)
 			(show_name no)
@@ -22856,7 +22876,7 @@
 		(instances
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "#FLG03")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -23211,8 +23231,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 237.49 68.58 180)
+		(lib_id "power:GND")
+		(at 223.52 69.85 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23221,31 +23241,30 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b6d5d439-be95-45e4-96f8-75de13061356")
-		(property "Reference" "R13"
-			(at 240.03 67.3099 0)
+		(uuid "b5c9c5d7-2c59-4f96-90ff-da4a1f0245eb")
+		(property "Reference" "#PWR043"
+			(at 223.52 63.5 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "10K"
-			(at 240.03 69.8499 0)
+		(property "Value" "GND"
+			(at 223.52 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 239.268 68.58 90)
+		(property "Footprint" ""
+			(at 223.52 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23256,7 +23275,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 68.58 0)
+			(at 223.52 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 223.52 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef3cd73b-b1bf-4706-9393-01606fccd8da")
+		)
+		(instances
+			(project "Heart_Monitor_KiCad"
+				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 240.03 67.31 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b6d5d439-be95-45e4-96f8-75de13061356")
+		(property "Reference" "R13"
+			(at 242.57 66.0399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10K"
+			(at 242.57 68.5799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 241.808 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23267,7 +23365,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 237.49 68.58 0)
+			(at 240.03 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23278,7 +23376,7 @@
 			)
 		)
 		(property "LCSC" "C25744"
-			(at 237.49 68.58 0)
+			(at 240.03 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23298,6 +23396,136 @@
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Tactile Button:SKQGABE010")
+		(at 264.16 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b736e1ac-b1c6-44c6-bcaa-b37eace56974")
+		(property "Reference" "RESET1"
+			(at 264.16 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SKQGABE010"
+			(at 264.16 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Tactile Button:KEY-SMD_4P-L5.2-W5.2-P3.70-LS6.4"
+			(at 264.16 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Tactile-Switches_ALPS_SKQGABE010_5-2-5-2-1-5-1-57N_C115351.html"
+			(at 264.16 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 264.16 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ALPSALPINE(阿尔卑斯阿尔派)"
+			(at 264.16 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SKQGABE010"
+			(at 264.16 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C115351"
+			(at 264.16 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C115351 "
+			(at 264.16 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd0aac5f-0da1-4276-9e8f-8691f942fe4b")
+		)
+		(pin "2"
+			(uuid "2c53db74-c795-4966-940f-bab7c2d0099d")
+		)
+		(pin "3"
+			(uuid "d3af40da-e1a4-4824-8bb7-cffb26a1a9c1")
+		)
+		(pin "4"
+			(uuid "754a96db-18d9-42f2-9754-3720de5b1d7c")
+		)
+		(instances
+			(project "Heart_Monitor_KiCad"
+				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
+					(reference "RESET1")
 					(unit 1)
 				)
 			)
@@ -23735,7 +23963,7 @@
 		(dnp no)
 		(uuid "c68ae5ea-c610-4f57-aca6-3c990b056bd3")
 		(property "Reference" "C8"
-			(at 59.436 140.97 90)
+			(at 58.674 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23745,7 +23973,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 56.896 140.97 90)
+			(at 61.214 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23754,7 +23982,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 65.7352 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -23787,6 +24015,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C59461"
+			(at 64.77 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "633c2e98-7484-46d2-982d-87ae52ff7944")
 		)
@@ -23797,6 +24036,130 @@
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Tactile Button:FTC252012S3R3MBCA")
+		(at 58.42 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c7d02f32-871d-4a4a-a1dc-e55c9aff1b85")
+		(property "Reference" "U11"
+			(at 58.42 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3uH"
+			(at 58.42 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Tactile Button:IND-SMD_L2.5-W2.0"
+			(at 58.42 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5832373.pdf"
+			(at 58.42 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "cjiang(长江微电)"
+			(at 58.42 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "FTC252012S3R3MBCA"
+			(at 58.42 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5832373"
+			(at 58.42 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5832373"
+			(at 58.42 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f17281c-e0d6-416f-82bb-31d8bffc2dfd")
+		)
+		(pin "2"
+			(uuid "6fd26c92-710e-412a-a2fc-6ec804e8dab3")
+		)
+		(instances
+			(project "Heart_Monitor_KiCad"
+				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
+					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -23857,6 +24220,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 46.99 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 46.99 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24098,7 +24472,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cbc2d60d-4181-46bf-a3d8-b63cea4ffd09")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR047"
 			(at 238.76 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -24158,7 +24532,7 @@
 		(instances
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "#PWR048")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -24273,7 +24647,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 68.8848 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -24297,6 +24671,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 69.85 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C59461"
+			(at 69.85 140.97 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24832,7 +25217,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1b72242-8b03-41fc-9e1c-de2ecb1c1f08")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR048"
 			(at 238.76 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -24892,7 +25277,7 @@
 		(instances
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "#PWR049")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -24900,7 +25285,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 72.39 137.16 0)
+		(at 67.31 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24910,8 +25295,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e253913b-3a98-4f2a-8d66-5c4a2c08fa6c")
-		(property "Reference" "#FLG04"
-			(at 72.39 135.255 0)
+		(property "Reference" "#FLG01"
+			(at 67.31 135.255 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24922,7 +25307,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 72.39 132.08 0)
+			(at 67.31 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24932,7 +25317,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 137.16 0)
+			(at 67.31 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24943,7 +25328,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 137.16 0)
+			(at 67.31 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24954,7 +25339,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 72.39 137.16 0)
+			(at 67.31 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24970,7 +25355,7 @@
 		(instances
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "#FLG04")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -25237,7 +25622,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4cf763c-c7aa-41de-ae35-022cd34c2802")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR016"
 			(at 73.66 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -25297,7 +25682,7 @@
 		(instances
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "#PWR017")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -25461,7 +25846,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 256.54 77.47 0)
+		(at 256.54 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -25472,7 +25857,7 @@
 		(fields_autoplaced yes)
 		(uuid "e7ee4f4c-ad6a-4790-bf57-dda276aa9c05")
 		(property "Reference" "#PWR052"
-			(at 256.54 83.82 0)
+			(at 256.54 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25483,7 +25868,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 256.54 82.55 0)
+			(at 256.54 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25493,7 +25878,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 77.47 0)
+			(at 256.54 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25504,7 +25889,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 77.47 0)
+			(at 256.54 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25515,7 +25900,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 256.54 77.47 0)
+			(at 256.54 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26170,7 +26555,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C105871"
+		(property "LCSC" "C25900"
 			(at 31.75 31.75 0)
 			(hide yes)
 			(show_name no)
