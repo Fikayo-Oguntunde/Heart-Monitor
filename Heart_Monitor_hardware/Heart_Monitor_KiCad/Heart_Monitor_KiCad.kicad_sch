@@ -9461,6 +9461,16 @@
 		)
 		(uuid "27efa9b7-39e4-44a8-87bc-7e3eef5bcef2")
 	)
+	(text "**Connection Checked :]"
+		(exclude_from_sim no)
+		(at 32.512 99.568 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2a6a61f8-94fc-4d0f-aee1-78fdc9e19872")
+	)
 	(text "MAX30101\n"
 		(exclude_from_sim no)
 		(at 22.86 15.494 0)
@@ -9472,6 +9482,16 @@
 			)
 		)
 		(uuid "30dee491-83a5-4633-acfc-0f3685f97e68")
+	)
+	(text "**Connection Checked :]"
+		(exclude_from_sim no)
+		(at 25.146 18.542 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "36251e29-0d0b-4de3-a1c6-04b7cae7d74b")
 	)
 	(text "Max current draw during \nbursts: 500mA [from 3.3V]"
 		(exclude_from_sim no)
@@ -9682,6 +9702,16 @@
 		)
 		(uuid "d9d2cf74-12fb-487c-97e9-fed79d97095a")
 	)
+	(text "**Connection Checked :]"
+		(exclude_from_sim no)
+		(at 154.686 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "dba86d61-82e0-47b8-846d-e79d600c8617")
+	)
 	(text "max LC76GABMD draws: 50mA(estimate\nsince datasheet claim 30mA normal \noperation) [from 3.3V]"
 		(exclude_from_sim no)
 		(at 360.426 137.668 0)
@@ -9702,7 +9732,7 @@
 		)
 		(uuid "f416bb89-ddf5-4f3e-81e4-b3b72dfcc625")
 	)
-	(text "max approximate draw\nof LED(personal guess): \n30mA [from 3v3]"
+	(text "max approximate draw\nof LED(personal guess): \n200mA [from 3v3]"
 		(exclude_from_sim no)
 		(at 137.414 75.946 0)
 		(effects
