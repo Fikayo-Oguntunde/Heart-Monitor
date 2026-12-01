@@ -7628,307 +7628,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:Q_NMOS_GSD"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Q_NMOS_GSD"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "N-MOSFET transistor, gate/source/drain"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Q_NMOS_GSD_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.921 0.381) (xy 3.683 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Q_NMOS_GSD_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "easy2kicad:A-MICROTF-1.85A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -9099,18 +8798,6 @@
 		(uuid "44abe818-e6a8-49dd-a829-f173a80635f4")
 	)
 	(rectangle
-		(start 240.03 168.91)
-		(end 270.51 176.53)
-		(stroke
-			(width 0)
-			(type dot)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "4ca5ca1f-529e-4b7f-817f-9a99973b043f")
-	)
-	(rectangle
 		(start 241.3 243.84)
 		(end 269.24 248.92)
 		(stroke
@@ -9721,16 +9408,6 @@
 			)
 		)
 		(uuid "e013ad0a-022b-468a-a2ac-fc83a9aa9462")
-	)
-	(text "These components pose \n0mA draw,but 2mA to be safe\n[from 3.3V]"
-		(exclude_from_sim no)
-		(at 254.508 171.958 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f416bb89-ddf5-4f3e-81e4-b3b72dfcc625")
 	)
 	(text "max approximate draw\nof LED(personal guess): \n200mA [from 3v3]"
 		(exclude_from_sim no)
@@ -10376,16 +10053,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 190.5) (xy 231.14 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14d0f2de-c004-4905-bcce-72d55351aa1e")
-	)
-	(wire
-		(pts
 			(xy 205.74 68.58) (xy 208.28 68.58)
 		)
 		(stroke
@@ -10876,7 +10543,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 171.45) (xy 238.76 177.8)
+			(xy 238.76 168.91) (xy 238.76 177.8)
 		)
 		(stroke
 			(width 0)
@@ -11886,16 +11553,6 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 180.34) (xy 238.76 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a45cbfc7-8052-40d7-a636-eb3baaa79395")
-	)
-	(wire
-		(pts
 			(xy 172.72 60.96) (xy 175.26 60.96)
 		)
 		(stroke
@@ -12346,6 +12003,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 180.34) (xy 238.76 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da845969-32b0-452e-abd4-cad503015ad2")
+	)
+	(wire
+		(pts
 			(xy 250.19 222.25) (xy 250.19 232.41)
 		)
 		(stroke
@@ -12553,16 +12220,6 @@
 			(type default)
 		)
 		(uuid "ee1a5aaf-790f-4e48-b771-3dfc914ce74c")
-	)
-	(wire
-		(pts
-			(xy 238.76 195.58) (xy 238.76 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0dd8730-1653-4904-980c-9a24e36afed8")
 	)
 	(wire
 		(pts
@@ -13113,16 +12770,6 @@
 			(justify left bottom)
 		)
 		(uuid "5b28c2b7-72e8-43cf-b403-fda92e6815d4")
-	)
-	(label "Audio_PWM"
-		(at 228.6 190.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5b35aadf-5d9a-4e51-a94b-7b97cf033302")
 	)
 	(label "MISO"
 		(at 110.49 113.03 180)
@@ -13693,6 +13340,16 @@
 			(justify right bottom)
 		)
 		(uuid "d79bfa9a-c6ff-4f20-b4e4-eadc09fd2198")
+	)
+	(label "Audio_PWM"
+		(at 238.76 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d901e325-6169-4eec-be8e-df7e7ddda116")
 	)
 	(label "GPIO_36"
 		(at 208.28 55.88 0)
@@ -17606,102 +17263,6 @@
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
 					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:Q_NMOS_GSD")
-		(at 236.22 190.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "40b1ca42-03b2-492a-9a20-a18620bbebe3")
-		(property "Reference" "Q1"
-			(at 242.57 189.2299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2N7002"
-			(at 242.57 191.7699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 241.3 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
-			(at 236.22 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "N-MOSFET transistor, gate/source/drain"
-			(at 236.22 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C8545"
-			(at 236.22 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "083fd9cd-7fad-4f0f-89d8-fc10ceec5495")
-		)
-		(pin "1"
-			(uuid "3ecf15de-be31-4e02-81d4-4e30655a1892")
-		)
-		(pin "2"
-			(uuid "83bb7972-da86-41a4-b832-54dbaf113189")
-		)
-		(instances
-			(project "Heart_Monitor_KiCad"
-				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -24484,84 +24045,6 @@
 			(project "Heart_Monitor_KiCad"
 				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
 					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 238.76 171.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cbc2d60d-4181-46bf-a3d8-b63cea4ffd09")
-		(property "Reference" "#PWR047"
-			(at 238.76 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 238.76 166.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 238.76 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 238.76 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5acef08d-77e4-4ff7-980e-2a7de60754aa")
-		)
-		(instances
-			(project "Heart_Monitor_KiCad"
-				(path "/bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
-					(reference "#PWR047")
 					(unit 1)
 				)
 			)
