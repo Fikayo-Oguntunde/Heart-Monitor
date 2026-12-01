@@ -15319,7 +15319,7 @@
 				)
 			)
 		)
-		(property "Footprint" "GNSS_antenna:Untitled"
+		(property "Footprint" "GNSS_antenna:PPX-C025GL1W"
 			(at 341.63 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -19312,7 +19312,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5fa40515-dbe7-43d9-9b44-4aaa2655541d")
 		(property "Reference" "#PWR038"
 			(at 186.69 195.58 0)
@@ -19326,7 +19325,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 186.69 194.31 0)
+			(at 190.246 189.484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
