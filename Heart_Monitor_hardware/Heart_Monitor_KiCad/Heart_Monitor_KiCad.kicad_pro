@@ -266,7 +266,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.0"
+      "sch_revision": "2.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -729,7 +729,7 @@
         "uuid": "bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
       }
     ],
-    "used_designators": "U1-11,SW1-3,#FLG1-4,R1-17,J1-7,#PWR1-81,D1-8,C1-25,#SYM1,Q1-5,H1,TH1-2,Buzzer1,L1,AE1,BOOT1,RESET1,PowerButton1,KEY1",
+    "used_designators": "U1-13,SW1-3,#FLG1-4,R1-17,J1-7,#PWR1-81,D1-8,C1-25,#SYM1,Q1-5,H1,TH1-2,Buzzer1,L1,AE1,BOOT1,RESET1,PowerButton1,KEY1",
     "variants": []
   },
   "sheets": [

@@ -55,6 +55,7 @@ void Audio_PPG(void){
         vTaskDelay(pdMS_TO_TICKS(250));
     }
 }
+
 void Audio_EVENT(void){
     ESP_LOGI(TAG, "Event occurred")
     for(int i =0; i < BEEP2; i++){
@@ -63,6 +64,7 @@ void Audio_EVENT(void){
         ESP_ERROR_CHECK(Audio_STOP());
     }
 }
+
 void Audio_Alarm(void){
     ESP_LOGI(TAG, "Alarm has been triggered")
     for(int j =0; j < ALARM_RINGS; j++){
