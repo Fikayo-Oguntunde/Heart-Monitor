@@ -13434,7 +13434,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15525"
+		(property "LCSC" " C59461"
 			(at 53.34 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -16061,7 +16061,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15525"
+		(property "LCSC" "C77000"
 			(at 267.97 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -17207,7 +17207,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15525"
+		(property "LCSC" "C1525"
 			(at 254 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -18500,6 +18500,17 @@
 			)
 		)
 		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+			(at 41.91 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6186"
 			(at 41.91 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -20218,7 +20229,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15525"
+		(property "LCSC" "C77000"
 			(at 29.21 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -22969,7 +22980,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15525"
+		(property "LCSC" "C77000"
 			(at 16.51 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -23838,6 +23849,17 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+			(at 233.68 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2827654"
 			(at 233.68 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -25029,7 +25051,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15525"
+		(property "LCSC" "C77000"
 			(at 375.92 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -25574,7 +25596,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15525"
+		(property "LCSC" "C77000"
 			(at 271.78 30.48 0)
 			(hide yes)
 			(show_name no)
