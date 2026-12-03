@@ -78,12 +78,20 @@
       ],
       "drc_exclusions": [
         [
-          "annular_width|173070000|102710000|9e48480f-78c5-4b0e-b33d-50152590879e|00000000-0000-0000-0000-000000000000",
-          "This is how the footrpint is supposed to be"
+          "annular_width|172710000|104560000|f098f58b-544a-437c-a755-fc6e861775c1|00000000-0000-0000-0000-000000000000",
+          ""
         ],
         [
-          "annular_width|173070000|110710000|f098f58b-544a-437c-a755-fc6e861775c1|00000000-0000-0000-0000-000000000000",
-          "This is how the footrpint is supposed to be"
+          "annular_width|172710000|112560000|9e48480f-78c5-4b0e-b33d-50152590879e|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "padstack|172710000|104560000|f098f58b-544a-437c-a755-fc6e861775c1|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "padstack|172710000|112560000|9e48480f-78c5-4b0e-b33d-50152590879e|00000000-0000-0000-0000-000000000000",
+          ""
         ],
         [
           "silk_edge_clearance|120452000|103993000|771b2978-93df-4039-9fa8-a5109c0c5649|3dd97db8-2042-48e9-a5b8-44d36c2c2a08",
@@ -91,18 +99,6 @@
         ],
         [
           "silk_edge_clearance|120474653|103993000|771b2978-93df-4039-9fa8-a5109c0c5649|67499362-1ac5-4ffd-8583-ccf5e8f6a2ea",
-          ""
-        ],
-        [
-          "silk_edge_clearance|177000000|112090000|71205900-b2c7-4cca-90d2-9a733a32cbf3|470ac37a-0ddc-4344-a582-82ef87ca48e1",
-          "Ignored"
-        ],
-        [
-          "silk_edge_clearance|177000000|115760000|71205900-b2c7-4cca-90d2-9a733a32cbf3|8019c2a9-9ec4-4015-aba6-322c94659413",
-          ""
-        ],
-        [
-          "silk_edge_clearance|177070000|112160000|71205900-b2c7-4cca-90d2-9a733a32cbf3|fdb74021-bb1c-48dd-8aeb-6079b5a98b57",
           ""
         ]
       ],
@@ -286,7 +282,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "2.1"
+      "sch_revision": "3.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -737,6 +733,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -749,7 +753,7 @@
         "uuid": "bd8cca2e-3013-4c5c-aba4-49dea2d8195f"
       }
     ],
-    "used_designators": "U1-13,SW1-3,#FLG1-5,R1-18,J1-7,#PWR1-82,D1-8,C1-25,#SYM1,Q1-5,H1,TH1-2,Buzzer1,L1,AE1,BOOT1,RESET1,PowerButton1,KEY1",
+    "used_designators": "U1-13,SW1-3,#FLG1-5,R1-27,J1-7,#PWR1-88,D1-8,C1-25,#SYM1,Q1-5,H1,TH1-2,Buzzer1,L1,AE1,BOOT1,RESET1,PowerButton1,KEY1",
     "variants": []
   },
   "sheets": [
