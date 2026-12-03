@@ -84,6 +84,26 @@
         [
           "annular_width|173070000|110710000|f098f58b-544a-437c-a755-fc6e861775c1|00000000-0000-0000-0000-000000000000",
           "This is how the footrpint is supposed to be"
+        ],
+        [
+          "silk_edge_clearance|120452000|103993000|771b2978-93df-4039-9fa8-a5109c0c5649|3dd97db8-2042-48e9-a5b8-44d36c2c2a08",
+          ""
+        ],
+        [
+          "silk_edge_clearance|120474653|103993000|771b2978-93df-4039-9fa8-a5109c0c5649|67499362-1ac5-4ffd-8583-ccf5e8f6a2ea",
+          ""
+        ],
+        [
+          "silk_edge_clearance|177000000|112090000|71205900-b2c7-4cca-90d2-9a733a32cbf3|470ac37a-0ddc-4344-a582-82ef87ca48e1",
+          "Ignored"
+        ],
+        [
+          "silk_edge_clearance|177000000|115760000|71205900-b2c7-4cca-90d2-9a733a32cbf3|8019c2a9-9ec4-4015-aba6-322c94659413",
+          ""
+        ],
+        [
+          "silk_edge_clearance|177070000|112160000|71205900-b2c7-4cca-90d2-9a733a32cbf3|fdb74021-bb1c-48dd-8aeb-6079b5a98b57",
+          ""
         ]
       ],
       "meta": {
