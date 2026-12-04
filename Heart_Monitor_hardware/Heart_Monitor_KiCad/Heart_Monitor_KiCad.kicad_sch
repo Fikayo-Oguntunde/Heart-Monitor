@@ -9961,6 +9961,16 @@
 	)
 	(wire
 		(pts
+			(xy 294.64 77.47) (xy 297.18 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ce30404-de81-4680-8369-046a9dd1191b")
+	)
+	(wire
+		(pts
 			(xy 166.37 35.56) (xy 175.26 35.56)
 		)
 		(stroke
@@ -10651,16 +10661,6 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 77.47) (xy 297.18 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42f1cadd-5e16-4a86-802e-83480065a965")
-	)
-	(wire
-		(pts
 			(xy 179.07 193.04) (xy 198.12 193.04)
 		)
 		(stroke
@@ -11018,16 +11018,6 @@
 			(type default)
 		)
 		(uuid "58c85cb4-6910-40e6-ae8d-becde598b8d7")
-	)
-	(wire
-		(pts
-			(xy 322.58 74.93) (xy 325.12 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59ae9f3b-6b37-400c-9e6a-d4e964c0ac77")
 	)
 	(wire
 		(pts
@@ -11871,7 +11861,7 @@
 	)
 	(wire
 		(pts
-			(xy 325.12 77.47) (xy 322.58 77.47)
+			(xy 322.58 77.47) (xy 327.66 77.47)
 		)
 		(stroke
 			(width 0)
@@ -11948,6 +11938,16 @@
 			(type default)
 		)
 		(uuid "adee62a5-547f-4ea1-aaf0-2f7da40599c3")
+	)
+	(wire
+		(pts
+			(xy 322.58 74.93) (xy 330.2 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae619b67-58aa-4fc1-896c-8c031eb817ef")
 	)
 	(wire
 		(pts
@@ -12218,16 +12218,6 @@
 			(type default)
 		)
 		(uuid "d7c00091-a2f4-41cb-b36a-1744e413e132")
-	)
-	(wire
-		(pts
-			(xy 325.12 74.93) (xy 325.12 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9ea4786-7919-4dc6-89bb-ee97b7f7268c")
 	)
 	(wire
 		(pts
@@ -12879,6 +12869,16 @@
 		)
 		(uuid "32953956-718e-481e-93a4-9d3ed5024970")
 	)
+	(label "D1{slash}D2"
+		(at 294.64 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "35c93687-1b5a-4314-907d-fb411e17d649")
+	)
 	(label "GPIO_35"
 		(at 234.95 232.41 270)
 		(effects
@@ -12958,6 +12958,16 @@
 			(justify right bottom)
 		)
 		(uuid "3ebf257e-6540-4fb7-9271-a015258422c3")
+	)
+	(label "D1{slash}D2"
+		(at 327.66 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "42819f24-9b4d-4f6d-bb76-bd79e0d3b7be")
 	)
 	(label "SDA"
 		(at 163.83 50.8 180)
@@ -13619,16 +13629,6 @@
 		)
 		(uuid "cc33c449-f639-44a5-bf0c-8e59e3b2fa27")
 	)
-	(label "Cout"
-		(at 294.64 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "cc5846f0-ddff-4fd6-b559-edc457d2d728")
-	)
 	(label "INT2_BMA253"
 		(at 118.11 125.73 180)
 		(effects
@@ -13738,6 +13738,16 @@
 			(justify left bottom)
 		)
 		(uuid "db072236-a03a-435a-b72d-b643f73881f1")
+	)
+	(label "Cout"
+		(at 330.2 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e014ed4a-ea68-4fba-99aa-867f4bfb7d4b")
 	)
 	(label "GPIO_20"
 		(at 241.3 137.16 0)
