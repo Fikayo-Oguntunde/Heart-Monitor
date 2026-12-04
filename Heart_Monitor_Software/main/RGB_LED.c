@@ -78,6 +78,7 @@ esp_err_t event_color_set(color_state_t color, led_index_t index){
 
 esp_err_t led_color_flash(void){
     ESP_ERROR_CHECK(led_strip_refresh(led_strip));
+    return ESP_OK;
 }
 
 esp_err_t led_off_index(led_index_t index){ 
