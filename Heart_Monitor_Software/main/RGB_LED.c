@@ -5,7 +5,7 @@
 #include "RGB_LED.h"
 
 
-static const TAG = "RGB LED";
+static const *TAG = "RGB LED";
 led_strip_config_t strip_config = {
     .strip_gpio_num = LED_DATA,
     .max_leds = NUM_LED,
