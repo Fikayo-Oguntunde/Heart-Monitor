@@ -8076,6 +8076,7 @@
 		(property "Reference" "U7"
 			(at 0 -13.8 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "edd1e478-8e33-4f75-9e12-806bb3a7c9f1")
 			(effects
 				(font
