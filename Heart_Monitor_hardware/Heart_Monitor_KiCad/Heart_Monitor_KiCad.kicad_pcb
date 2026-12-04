@@ -11068,7 +11068,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3681751"
+		(property "LCSC" "C2872703"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27652,22 +27652,6 @@
 		(uuid "dd09555c-94b3-41b8-97af-cfcb26837fc6")
 	)
 	(segment
-		(start 149.62 138.29)
-		(end 148.95 138.96)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(D1-K)")
-		(uuid "00c160c7-46c4-479b-bbcc-4741eee6a19b")
-	)
-	(segment
-		(start 149.62 126.55)
-		(end 149.62 138.29)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(D1-K)")
-		(uuid "831e3fc8-6699-4ccd-a03a-790f2f75a140")
-	)
-	(segment
 		(start 136.96 124.46)
 		(end 136.96 123.36)
 		(width 0.2)
@@ -27730,6 +27714,22 @@
 		(layer "F.Cu")
 		(net "/D1{slash}D2")
 		(uuid "ee2415ed-9ff9-43ff-bcd6-45389fb4fc8e")
+	)
+	(segment
+		(start 149.62 138.29)
+		(end 148.95 138.96)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(D1-K)")
+		(uuid "00c160c7-46c4-479b-bbcc-4741eee6a19b")
+	)
+	(segment
+		(start 149.62 126.55)
+		(end 149.62 138.29)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(D1-K)")
+		(uuid "831e3fc8-6699-4ccd-a03a-790f2f75a140")
 	)
 	(zone
 		(net "GND")

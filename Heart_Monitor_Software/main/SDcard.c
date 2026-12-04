@@ -3,7 +3,7 @@
 #define GPIO_CS GPIO_NUM_16
 sdspi_device_config_t sd_device= {
 
-    .host_id = ,
+    .host_id = SPI1_HOST,
     .gpio_cs = GPIO_CS,
     .gpio_cd = GPIO_NUM_NC,
     .gpio_wp = GPIO_NUM_NC,
