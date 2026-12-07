@@ -1,0 +1,12 @@
+#define CSI_D4     GPIO_NUM_42
+#define CSI_D4     GPIO_NUM_41
+#define CSI_D5     GPIO_NUM_40
+#define CSI_D7     GPIO_NUM_39
+#define CSI_MCLK   GPIO_NUM_38
+#define CSI_PCLK   GPIO_NUM_37
+#define CSI_VSYNC  GPIO_NUM_36
+#define CSI_HSYNC  GPIO_NUM_35
+#define CSI_D3     GPIO_NUM_34
+#define CSI_D2     GPIO_NUM_33
+#define CSI_DO     GPIO_NUM_21
+#define TWI_SCK    GPIO_NUM_26
